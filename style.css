@@ -1,0 +1,100 @@
+/* CSS Document */
+/* Blanket Rules*/
+* {
+	margin:0;
+	padding:0;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:12px;
+	color:#ffffff;
+	background:#333333 url(images/bg_texture.png);
+}
+
+.clear {
+	clear:both;
+}
+
+/* font rules */
+@font-face {
+    font-family: 'LiberationSerifRegular';
+    src: url('fonts/LiberationSerif-Regular-webfont.eot');
+    src: url('fonts/LiberationSerif-Regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('fonts/LiberationSerif-Regular-webfont.woff') format('woff'),
+         url('fonts/LiberationSerif-Regular-webfont.ttf') format('truetype'),
+         url('fonts/LiberationSerif-Regular-webfont.svg#LiberationSerifRegular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* content rules */
+header {
+	background:url(images/bg_header.png) repeat;
+	margin-top:45px;
+	padding:45px 0;
+	text-align:center;
+}
+
+.language_box {
+	background-color:#000000;
+	border:1px solid #383838;
+	width:960px;
+	margin:0 auto;
+	padding-bottom:52px;
+}
+
+.language_box h1 {
+	font-size:24px;
+	color:#787878;
+	font-family:LiberationSerifRegular, Georgia, "Times New Roman", Times, serif;
+	padding:52px 0px 20px 0px;
+	margin:0 52px;
+	text-transform:uppercase;
+	border-bottom:1px solid #232323;
+}
+
+.languages {
+	margin:0 52px;
+	margin-top:30px;
+	width:480px;
+	float:left;
+	border-right:1px solid #232323;
+}
+
+.left {
+	float:left;
+	width:175px;
+}
+
+.right {
+	float:right;
+	width:175px;
+}
+
+.center {
+	float:left;
+	width:120px;
+}
+
+.languages h3 {
+	font-size:14px;
+	text-transform:uppercase;
+	color:#ed1c24;
+	font-family:LiberationSerifRegular, Georgia, "Times New Roman", Times, serif;
+	margin-left:25px;
+	padding-bottom:20px;
+}
+
+
+.languages ul li {
+	list-style:none;
+	margin-bottom:18px;
+}
+
+.languages ul a {
+	color:#ffffff;
+	text-decoration:none;
+	background:url(images/bullet_home.png) no-repeat 11px center;
+	padding-left:25px;
+}

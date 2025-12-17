@@ -1,0 +1,1227 @@
+3.2.1 (Media Mark)
+cdb63f2e3cd2476694feb049b1dfcaa274830257
+o:Sass::Tree::RootNode
+:
+@linei:@template"v#/* Welcome to Compass.
+ * In this file you should write your main styles. (or centralize your imports)
+ * Import this file using the following HTML or equivalent:
+ * <link href="/stylesheets/screen.css" media="screen, projection" rel="stylesheet" type="text/css" /> */
+
+@import "compass/reset";
+@import "compass/css3";
+/*variable & mixin declarations */
+$text: #727272;
+$links: #ed1c24;
+$half-white: #a3a3a3;
+$inside-text: #b1b1b1;
+$aller: 'Allerta', sans-serif;
+$marie: 'StMarieThin', Arial, sans-serif;
+$pristina: 'Pristina-Regular', Georgia, sans-serif;
+$dreamer: 'DreamerOne', Georgia, sans-serif;
+$bloc:'!TheBlackBloc-Bold', Georgia, sans-serif;
+
+/* font-face declarations */
+@font-face {
+	font-family: 'DreamerOne';
+	src: url('../fonts/dfdro__i.eot');
+	src: url('../fonts/dfdro__i.eot?#iefix') format('embedded-opentype'), url('../fonts/dfdro__i.woff') format('woff'), url('../fonts/dfdro__i.ttf') format('truetype'), url('../fonts/dfdro__i.svg#dfdro__i') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Pristina-Regular';
+	src: url('../fonts/pristina.eot');
+	src: url('../fonts/pristina.eot?#iefix') format('embedded-opentype'), url('../fonts/pristina.woff') format('woff'), url('../fonts/pristina.ttf') format('truetype'), url('../fonts/pristina.svg#pristina') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: '!TheBlackBloc-Bold';
+	src: url('../fonts/!theblackbloc-bold.eot');
+	src: url('../fonts/!theblackbloc-bold.eot?#iefix') format('embedded-opentype'), url('../fonts/!theblackbloc-bold.woff') format('woff'), url('../fonts/!theblackbloc-bold.ttf') format('truetype'), url('../fonts/!theblackbloc-bold.svg#!theblackbloc-bold') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+/* basic rules */ 
+* {
+	margin: 0;
+	padding: 0;
+ 	.clear {
+ 			clear: both;
+	}
+	vertical-align:baseline;
+}
+
+body {
+	background: #000 url('../images/bg_body.png') no-repeat center 0px;
+ 	.wrapper {
+ 		width: 1065px;
+ 		margin: 0 auto;
+ 	 	position:relative;
+	}
+ 	color:$text;
+ 	font-family:SegoeUI, arial, serif;
+ 	font-size:14px;
+ 	top:0 !important;
+}
+
+header.lang_search {
+	margin-top: 18px;
+	text-align: right;
+ 	ul li {
+ 	display: inline;
+ 	margin-right: 6px;
+ 	padding-right: 6px;
+ 	border-right: 1px solid $text;
+ 	a {
+ 	   color: $links;
+ 	   font-size: 14px;
+       text-decoration: none;
+ 	   &:hover, &.active {
+ 						  color:$links;
+      }
+}
+ &.omega {
+ border-right: none;
+ padding-right: 0;
+}
+}
+
+ul input {
+	width: 153px;
+	padding: 8px 20px;
+	font-size: 14px;
+	background: #333 url('../images/bg_search_box.png');
+	border: none;
+}
+
+}
+
+-webkit-input-placeholder {
+	color:#545454 !important;
+}
+
+/* bottom header styling */  
+div.left {
+	width: 49%;
+	float: left;
+}
+
+div.right {
+	width: 50%;
+	float: right;
+	text-align: right;
+	padding: 21px 0;
+ ul {
+ float: right;
+ li {
+ display: inline;
+ margin-left: 2px;
+}
+}
+
+span {
+	text-transform: uppercase;
+	position: relative;
+	top: 5px;
+	padding-right: 5px;
+}
+}
+
+/* main content styling starts from here */
+/* main nav */
+nav {
+	margin-top: 40px;
+	width: 230px;
+	position: relative;
+ ul li {
+ margin-bottom: 20px;
+ 	a {
+ 	   color: $text;
+ 	   text-decoration: none;
+ 	   font-family: verdana, arial, serif;
+	   }
+    }
+}
+
+/* main text styling */
+p.main_text {
+	float: right;
+	width: 345px;
+	margin-right: 100px;
+	font-size: 21px;
+ 	font-family: $dreamer;
+	word-spacing: 1px;
+	line-height: 35px;
+	position: relative;
+	top: 89px;
+ 	strong {
+ 			font-family: $pristina;
+ 			font-size: 82px;
+ 			line-height: 20px;
+ 			position: absolute;
+ 			margin-left: -30px;
+ 			margin-top: 20px;
+}
+
+strong.last_quote {
+	margin-left: 0px;
+	margin-top: 30px;
+	}
+}
+
+/* slideshow styling */
+#slideshow {
+	position: relative;
+	height: 629px;
+	width: 596px;
+	z-index: -1;
+	top: 42px;
+}
+
+#slideshow img {
+	position: absolute;
+	top: 38px;
+	left: 5px;
+	z-index: 0;
+	display:none;
+}
+
+/* navigation styling start */
+ul#accordion {
+	width: 200px;
+	margin-top: 40px;
+	float: left;
+	position:absolute;
+	li {
+		margin-bottom: 20px;
+		a {
+			color: $text;
+			text-decoration: none;
+			font-size: 14px;
+		}
+		ul {
+			margin-left:10px;
+			li {
+				margin-top: 10px;
+				margin-bottom: 10px;
+				a {
+					color: $text;
+					font-size: 12px;
+					&:hover, &.active {
+						color:red;
+					}
+				}
+				ul li a {
+					color: $text;
+				}
+			} 
+		}
+	}
+}
+/* navigation styling end */
+
+/* central bangle pic  */
+img.bangles {
+	padding-left: 134px;
+	padding-top: 50px;
+	margin-right:70px;
+}
+
+/* footer styling */
+footer {
+		margin-top: 144px;
+		padding: 30px 0;
+ 		p {
+ 		   text-align: center;
+ 		   color: #a3a3a3;
+ 		   font-family: copperplate, arial;
+ 		   font-size: 10px;
+ 	       text-transform: uppercase;
+       }
+}
+
+/* end of footer styling */
+
+/* ---------- ABOUT US ---------- */
+.inside nav {
+	width: 230px;
+	float: left;
+}
+
+.inside section.some_text {
+	width: 375px;
+	float: right;
+ 	p.main_text {
+ 		margin-right: 0px;
+ 		top:0;
+ 		width: 297px;
+ 		margin-right: 63px;
+	}
+}
+
+.inside section p.main_text {
+	margin-top: 40px;
+}
+
+.inside img.bangles {
+	padding-left: 0;
+	padding-top: 0;
+	float: right;
+	margin-top: 34px;
+}
+
+section.about {
+	width: 800px;
+	background-color: #494949;
+	background-color: rgba(255, 255, 255, .10);
+	margin: 20px auto 0 139px;
+	padding: 28px 0 10px 0;
+	h1 {
+	 font-family: $bloc;
+	 font-size: 24px;
+	 font-weight: bold;
+	 color: $inside-text;
+	 padding: 0 32px;
+	 margin-bottom:20px;
+	}
+	p {
+ 	color: $half-white;
+	padding: 0 32px;
+ 	font-family:Tahoma, Geneva, sans-serif;;
+	line-height: 30px;
+	letter-spacing:1px;
+	font-size: 12px;
+	margin-bottom: 22px;
+ 	img.about_pic {
+ 					float: right;
+ 					border: 6px solid #686868;
+ 					margin-top: 22px;
+					margin-left: 30px;
+	}
+	strong {
+		font-weight:bold;
+	}
+}
+p.about_last {
+	margin-bottom: 0px;
+}
+ul.about {
+	margin-top:00px;
+	margin-bottom:20px;
+	li {
+		color: $half-white;
+		padding: 0 32px;
+		font-family: $aller;
+		line-height:30px;
+		font-size:12px;
+	}
+}
+
+p.last-child {
+	margin-bottom: 0;
+}
+}
+
+
+
+/* -------------------- CONTACT US -------------------- */
+aside.contact {
+	width: 202px;
+	float: left;
+ 	ul {
+ 		margin-left: 32px;
+ 		margin-top: 36px;
+ 		li {
+ 			color: $half-white;
+ 			margin-bottom: 10px;
+ 			font-family: $aller;
+ 			font-size: 12px;
+ 			ul {
+ 				margin-left:0px;
+ 				margin-top:0px;
+ 			}
+		}
+		span.contact_header {
+			display:block;
+			font-size:14px;
+			margin-bottom:10px;
+			margin-top:20px;
+		}
+	}
+	a {
+		color: $half-white;
+	}
+}
+
+section.form {
+	width: 590px;
+	float: right;
+ 	ul {
+ 		padding-left: 22px;
+ 		li {
+ 			margin-bottom: 14px;
+ 			color: #beb1a5;
+ 			font-size: 12px;
+ 			input {
+ 					width: 158px;
+ 					height: 0px;
+ 					color: $half-white;
+ 					font-size: 11px;
+ 					padding: 10px 10px;
+ 					border: none;
+ 					background-color: #333;
+ 					vertical-align:middle;
+			}
+ 			textarea {
+ 					   width: 430px;
+ 					   background-color: #333;
+ 					   border: none;
+ 					   color:$half-white;
+ 					   padding:10px;
+					}
+ label.message {
+ vertical-align: top;
+}
+ input#submit {
+ 		margin-left: 100px;
+ 		background-color:red;
+ 		color:#fff;
+ 		width:63px;
+ 		height:30px;
+	}
+}
+}
+
+h2 {
+	color: $half-white;
+	font-size: 14px;
+ 	font-family: $aller;
+	font-weight: regular;
+	padding-left: 22px;
+	margin-top: 35px;
+	}
+	p {
+		padding: 0 22px;
+	}
+}
+
+/* -------------------- product gallery styling -------------------- */
+section.gallery {
+	width: 830px;
+	min-height:638px;
+	float: right;
+	margin-top: 40px;
+ h1 {
+ margin-top: 24px;
+ font-family: $bloc;
+ font-size: 38px;
+}
+
+p {
+	margin-top: 22px;
+	padding-right: 80px;
+	line-height: 18px;
+	&.mail_text {
+		padding-right:0px;
+		clear:both;
+		a {
+			color:$half-white;
+			text-decoration:none;
+		} 
+	}
+}
+
+p.rollover {
+	float:right;
+	margin-right:-18px;
+	position:relative;
+	top:-35px;
+}
+
+/* gallery content start */
+section.gallery_content {
+	margin-top: 40px;
+ 	div.product_list {
+ 	width: 382px;
+ 	float: left;
+ 	ul li {
+ 			float: left;
+ 			width:125px;
+ 			text-align: center;
+ 			margin-bottom: 36px;
+ 			img {
+ 					display: block;
+ 					margin-bottom: 25px;
+ 					cursor:pointer;
+			}
+}
+}
+
+aside.product_zoom {
+	width: 400px;
+	float: right;
+	position:relative;
+	top:-25px;
+}
+}
+/* gallery content end */
+}
+
+/* -------------------- end of product gallery styling -------------------- */
+
+// google language tool styling
+.goog-te-gadget-simple {
+	background-color: #000 !important;
+	border:none !important;
+}
+
+.goog-te-gadget-simple .goog-te-menu-value span {
+	color:$text;
+}
+
+.goog-te-gadget-icon {
+	display:none;
+}
+
+iframe.goog-te-banner-frame {
+	position:absolute;
+	display:none;
+}
+
+// new styling
+#google_translate_element {
+	position:absolute !important;
+	right: 0;
+}
+
+.goog-logo-link {
+	display: none;
+}
+
+select.goog-te-combo {
+	background: #000000;
+	color: $text;
+	padding: 5px;
+	border:none;
+	border-collapse:collapse;
+	outline:none;
+	box-shadow:0 0 0 #000000;
+	option {
+		margin-bottom:3px;
+		padding:2px 10px;
+		border:none;
+	}
+}
+
+.goog-te-gadget {
+	color:#000000 !important;
+	div, span {
+		border:1px solid #000000 !important;
+		box-shadow: 0px 0px 0px #000 !important;
+	}
+}:@has_childrenT:@options{ :@children[Do:Sass::Tree::CommentNode
+:
+@type:normal;i;	@;
+[ :@value["/* Welcome to Compass.
+ * In this file you should write your main styles. (or centralize your imports)
+ * Import this file using the following HTML or equivalent:
+ * <link href="/stylesheets/screen.css" media="screen, projection" rel="stylesheet" type="text/css" /> */o:Sass::Tree::ImportNode
+;i;0:@imported_filename"compass/reset;	@;
+[ o;
+;i;0;"compass/css3;	@;
+[ o;
+;;;i;	@;
+[ ;["'/*variable & mixin declarations */o:Sass::Tree::VariableNode:@guarded0:
+@name"	text;i:
+@expro:Sass::Script::Color	:@attrs{	:
+alphai:
+greeniw:	blueiw:rediw;i;	@;0;	@;
+[ o;;0;"
+links;i;o;	;{	;i;i!;i);iÌ;i;	@;0;	@;
+[ o;;0;"half-white;i;o;	;{	;i;i£;i£;i£;i;	@;0;	@;
+[ o;;0;"inside-text;i;o;	;{	;i;i±;i±;i±;i;	@;0;	@;
+[ o;;0;"
+aller;i;o:Sass::Script::List	;i:@separator:
+comma;	@;[o:Sass::Script::String	;:string;i;	@;"Allertao;	;:identifier;i;	@;"sans-serif;	@;
+[ o;;0;"
+marie;i;o;	;i;;;	@;[o;	;;;i;	@;"StMarieThino;	;; ;i;	@;"
+Arialo;	;; ;i;	@;"sans-serif;	@;
+[ o;;0;"pristina;i;o;	;i;;;	@;[o;	;;;i;	@;"Pristina-Regularo;	;; ;i;	@;"Georgiao;	;; ;i;	@;"sans-serif;	@;
+[ o;;0;"dreamer;i;o;	;i;;;	@;[o;	;;;i;	@;"DreamerOneo;	;; ;i;	@;"Georgiao;	;; ;i;	@;"sans-serif;	@;
+[ o;;0;"	bloc;i;o;	;i;;;	@;[o;	;;;i;	@;"!TheBlackBloc-Boldo;	;; ;i;	@;"Georgiao;	;; ;i;	@;"sans-serif;	@;
+[ o;
+;;;i;	@;
+[ ;["!/* font-face declarations */o:Sass::Tree::DirectiveNode
+;i;T;	@;
+[
+o:Sass::Tree::PropNode;["font-family;i;	@:
+@tabsi ;
+[ :@prop_syntax:new;o;;; ;	@;"'DreamerOne'o;";["src;i;	@;#i ;
+[ ;$;%;o:Sass::Script::Funcall;"url;i:@keywords{ ;	@:@splat0:
+@args[o;	;;;i;	@;"../fonts/dfdro__i.eoto;";["src;i;	@;#i ;
+[ ;$;%;o;	;i;;;	@;[	o;	;i;:
+space;	@;[o;&;"url;i;'{ ;	@;(0;)[o;	;;;i;	@;"!../fonts/dfdro__i.eot?#iefixo;&;"format;i;'{ ;	@;(0;)[o;	;;;i;	@;"embedded-opentypeo;	;i;;*;	@;[o;&;"url;i;'{ ;	@;(0;)[o;	;;;i;	@;"../fonts/dfdro__i.woffo;&;"format;i;'{ ;	@;(0;)[o;	;;;i;	@;"	woffo;	;i;;*;	@;[o;&;"url;i;'{ ;	@;(0;)[o;	;;;i;	@;"../fonts/dfdro__i.ttfo;&;"format;i;'{ ;	@;(0;)[o;	;;;i;	@;"truetypeo;	;i;;*;	@;[o;&;"url;i;'{ ;	@;(0;)[o;	;;;i;	@;"#../fonts/dfdro__i.svg#dfdro__io;&;"format;i;'{ ;	@;(0;)[o;	;;;i;	@;"svgo;";["font-weight;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"normalo;";["font-style;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"normal;["@font-faceo;!
+;i!;T;	@;
+[
+o;";["font-family;i";	@;#i ;
+[ ;$;%;o;;; ;	@;"'Pristina-Regular'o;";["src;i#;	@;#i ;
+[ ;$;%;o;&;"url;i#;'{ ;	@;(0;)[o;	;;;i#;	@;"../fonts/pristina.eoto;";["src;i$;	@;#i ;
+[ ;$;%;o;	;i$;;;	@;[	o;	;i$;;*;	@;[o;&;"url;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"!../fonts/pristina.eot?#iefixo;&;"format;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"embedded-opentypeo;	;i$;;*;	@;[o;&;"url;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"../fonts/pristina.woffo;&;"format;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"	woffo;	;i$;;*;	@;[o;&;"url;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"../fonts/pristina.ttfo;&;"format;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"truetypeo;	;i$;;*;	@;[o;&;"url;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"#../fonts/pristina.svg#pristinao;&;"format;i$;'{ ;	@;(0;)[o;	;;;i$;	@;"svgo;";["font-weight;i%;	@;#i ;
+[ ;$;%;o;;; ;	@;"normalo;";["font-style;i&;	@;#i ;
+[ ;$;%;o;;; ;	@;"normal;["@font-faceo;!
+;i);T;	@;
+[
+o;";["font-family;i*;	@;#i ;
+[ ;$;%;o;;; ;	@;"'!TheBlackBloc-Bold'o;";["src;i+;	@;#i ;
+[ ;$;%;o;&;"url;i+;'{ ;	@;(0;)[o;	;;;i+;	@;"$../fonts/!theblackbloc-bold.eoto;";["src;i,;	@;#i ;
+[ ;$;%;o;	;i,;;;	@;[	o;	;i,;;*;	@;[o;&;"url;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"+../fonts/!theblackbloc-bold.eot?#iefixo;&;"format;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"embedded-opentypeo;	;i,;;*;	@;[o;&;"url;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"%../fonts/!theblackbloc-bold.woffo;&;"format;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"	woffo;	;i,;;*;	@;[o;&;"url;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"$../fonts/!theblackbloc-bold.ttfo;&;"format;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"truetypeo;	;i,;;*;	@;[o;&;"url;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"7../fonts/!theblackbloc-bold.svg#!theblackbloc-boldo;&;"format;i,;'{ ;	@;(0;)[o;	;;;i,;	@;"svgo;";["font-weight;i-;	@;#i ;
+[ ;$;%;o;;; ;	@;"normalo;";["font-style;i.;	@;#i ;
+[ ;$;%;o;;; ;	@;"normal;["@font-faceo;
+;;;i1;	@;
+[ ;["/* basic rules */o:Sass::Tree::RuleNode:@parsed_ruleso:"Sass::Selector::CommaSequence:@filename" ;i2:@members[o:Sass::Selector::Sequence;/[o:#Sass::Selector::SimpleSequence
+;.@;i2:@sourceso:Set:
+@hash{ :@subject0;/[o:Sass::Selector::Universal;.@;i2:@namespace0;i2;T;	@;#i ;
+[	o;";["margin;i3;	@;#i ;
+[ ;$;%;o;;; ;	@;"0o;";["padding;i4;	@;#i ;
+[ ;$;%;o;;; ;	@;"0o;+;,o;-;." ;i5;/[o;0;/[o;1
+;.@ó;i5;2o;3;4{ ;50;/[o:Sass::Selector::Class;.@ó;["
+clear;i5;i5;T;	@;#i ;
+[o;";["
+clear;i6;	@;#i ;
+[ ;$;%;o;;; ;	@;"	both:
+@rule[".clearo;";["vertical-align;i8;	@;#i ;
+[ ;$;%;o;;; ;	@;"baseline;9["*o;+;,o;-;." ;i;;/[o;0;/[o;1
+;.@µ;i;;2o;3;4{ ;50;/[o:Sass::Selector::Element	;.@µ;["	body;i;;70;i;;T;	@;#i ;
+[o;";["background;i<;	@;#i ;
+[ ;$;%;o;	;i<;;*;	@;[
+o;	;{	;i;i ;i ;i ;i<;	@;0o;&;"url;i<;'{ ;	@;(0;)[o;	;;;i<;	@;"../images/bg_body.pngo;	;; ;i<;	@;"no-repeato;	;; ;i<;	@;"centero:Sass::Script::Number:@original"0px;i<;	@:@denominator_units[ ;i :@numerator_units["pxo;+;,o;-;." ;i=;/[o;0;/[o;1
+;.@⁄;i=;2o;3;4{ ;50;/[o;8;.@⁄;["wrapper;i=;i=;T;	@;#i ;
+[o;";["
+width;i>;	@;#i ;
+[ ;$;%;o;;; ;	@;"1065pxo;";["margin;i?;	@;#i ;
+[ ;$;%;o;;; ;	@;"0 autoo;";["position;i@;	@;#i ;
+[ ;$;%;o;;; ;	@;"relative;9[".wrappero;";["
+color;iB;	@;#i ;
+[ ;$;%;o:Sass::Script::Variable	;"	text;iB:@underscored_name"	text;	@o;";["font-family;iC;	@;#i ;
+[ ;$;%;o;;; ;	@;"SegoeUI, arial, serifo;";["font-size;iD;	@;#i ;
+[ ;$;%;o;;; ;	@;"	14pxo;";["top;iE;	@;#i ;
+[ ;$;%;o;;; ;	@;"0 !important;9["	bodyo;+;,o;-;." ;iH;/[o;0;/[o;1
+;.@;iH;2o;3;4{ ;50;/[o;:	;.@;["header;iH;70o;8;.@;["lang_search;iH;iH;T;	@;#i ;
+[	o;";["margin-top;iI;	@;#i ;
+[ ;$;%;o;;; ;	@;"	18pxo;";["text-align;iJ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;+;,o;-;." ;iK;/[o;0;/[o;1
+;.@4;iK;2o;3;4{ ;50;/[o;:	;.@4;["ul;iK;70o;1
+;.@4;iK;2o;3;4{ ;50;/[o;:	;.@4;["li;iK;70;iK;T;	@;#i ;
+[o;";["display;iL;	@;#i ;
+[ ;$;%;o;;; ;	@;"inlineo;";["margin-right;iM;	@;#i ;
+[ ;$;%;o;;; ;	@;"6pxo;";["padding-right;iN;	@;#i ;
+[ ;$;%;o;;; ;	@;"6pxo;";["border-right;iO;	@;#i ;
+[ ;$;%;o;	;iO;;*;	@;[o;;;<"1px;iO;	@;=[ ;i;>["pxo;	;; ;iO;	@;"
+solido;?	;"	text;iO;@"	text;	@o;+;,o;-;." ;iP;/[o;0;/[o;1
+;.@k;iP;2o;3;4{ ;50;/[o;:	;.@k;["a;iP;70;iP;T;	@;#i ;
+[	o;";["
+color;iQ;	@;#i ;
+[ ;$;%;o;?	;"
+links;iQ;@"
+links;	@o;";["font-size;iR;	@;#i ;
+[ ;$;%;o;;; ;	@;"	14pxo;";["text-decoration;iS;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;+;,o;-;." ;iT;/[o;0;/[o;1
+;.@å;iT;2o;3;4{ ;50;/[o:Sass::Selector::Parent;.@å;iTo:Sass::Selector::Pseudo
+;.@å;["
+hover;:
+class;iT:	@arg0o;0;/[o;1
+;.@å;iT;2o;3;4{ ;50;/[o;A;.@å;iTo;8;.@å;["active;iT;iT;T;	@;#i ;
+[o;";["
+color;iU;	@;#i ;
+[ ;$;%;o;?	;"
+links;iU;@"
+links;	@;9["&:hover, &.active;9["ao;+;,o;-;." ;iX;/[o;0;/[o;1
+;.@∞;iX;2o;3;4{ ;50;/[o;A;.@∞;iXo;8;.@∞;["
+omega;iX;iX;T;	@;#i ;
+[o;";["border-right;iY;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;";["padding-right;iZ;	@;#i ;
+[ ;$;%;o;;; ;	@;"0;9["&.omega;9["
+ul lio;+;,o;-;." ;i^;/[o;0;/[o;1
+;.@œ;i^;2o;3;4{ ;50;/[o;:	;.@œ;["ul;i^;70o;1
+;.@œ;i^;2o;3;4{ ;50;/[o;:	;.@œ;["
+input;i^;70;i^;T;	@;#i ;
+[
+o;";["
+width;i_;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+153pxo;";["padding;i`;	@;#i ;
+[ ;$;%;o;;; ;	@;"8px 20pxo;";["font-size;ia;	@;#i ;
+[ ;$;%;o;;; ;	@;"	14pxo;";["background;ib;	@;#i ;
+[ ;$;%;o;	;ib;;*;	@;[o;	;{	;i;i8;i8;i8;ib;	@;0o;&;"url;ib;'{ ;	@;(0;)[o;	;;;ib;	@;" ../images/bg_search_box.pngo;";["border;ic;	@;#i ;
+[ ;$;%;o;;; ;	@;"	none;9["ul input;9["header.lang_searcho;+;,o;-;." ;ih;/[o;0;/[o;1
+;.@;ih;2o;3;4{ ;50;/[o;:	;.@;["-webkit-input-placeholder;ih;70;ih;T;	@;#i ;
+[o;";["
+color;ii;	@;#i ;
+[ ;$;%;o;;; ;	@;"#545454 !important;9["-webkit-input-placeholdero;
+;;;il;	@;
+[ ;[" /* bottom header styling */o;+;,o;-;." ;im;/[o;0;/[o;1
+;.@(;im;2o;3;4{ ;50;/[o;:	;.@(;["div;im;70o;8;.@(;["	left;im;im;T;	@;#i ;
+[o;";["
+width;in;	@;#i ;
+[ ;$;%;o;;; ;	@;"49%o;";["
+float;io;	@;#i ;
+[ ;$;%;o;;; ;	@;"	left;9["div.lefto;+;,o;-;." ;ir;/[o;0;/[o;1
+;.@G;ir;2o;3;4{ ;50;/[o;:	;.@G;["div;ir;70o;8;.@G;["
+right;ir;ir;T;	@;#i ;
+[o;";["
+width;is;	@;#i ;
+[ ;$;%;o;;; ;	@;"50%o;";["
+float;it;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["text-align;iu;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["padding;iv;	@;#i ;
+[ ;$;%;o;;; ;	@;"21px 0o;+;,o;-;." ;iw;/[o;0;/[o;1
+;.@p;iw;2o;3;4{ ;50;/[o;:	;.@p;["ul;iw;70;iw;T;	@;#i ;
+[o;";["
+float;ix;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;+;,o;-;." ;iy;/[o;0;/[o;1
+;.@Ñ;iy;2o;3;4{ ;50;/[o;:	;.@Ñ;["li;iy;70;iy;T;	@;#i ;
+[o;";["display;iz;	@;#i ;
+[ ;$;%;o;;; ;	@;"inlineo;";["margin-left;i{;	@;#i ;
+[ ;$;%;o;;; ;	@;"2px;9["li;9["ulo;+;,o;-;." ;i;/[o;0;/[o;1
+;.@¢;i;2o;3;4{ ;50;/[o;:	;.@¢;["	span;i;70;i;T;	@;#i ;
+[	o;";["text-transform;i{;	@;#i ;
+[ ;$;%;o;;; ;	@;"uppercaseo;";["position;i|;	@;#i ;
+[ ;$;%;o;;; ;	@;"relativeo;";["top;i};	@;#i ;
+[ ;$;%;o;;; ;	@;"5pxo;";["padding-right;i~;	@;#i ;
+[ ;$;%;o;;; ;	@;"5px;9["	span;9["div.righto;
+;;;iÇ;	@;
+[ ;["0/* main content styling starts from here */o;
+;;;iÉ;	@;
+[ ;["/* main nav */o;+;,o;-;." ;iÑ;/[o;0;/[o;1
+;.@‘;iÑ;2o;3;4{ ;50;/[o;:	;.@‘;["nav;iÑ;70;iÑ;T;	@;#i ;
+[	o;";["margin-top;iÖ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	40pxo;";["
+width;iÜ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+230pxo;";["position;iá;	@;#i ;
+[ ;$;%;o;;; ;	@;"relativeo;+;,o;-;." ;ià;/[o;0;/[o;1
+;.@Ù;ià;2o;3;4{ ;50;/[o;:	;.@Ù;["ul;ià;70o;1
+;.@Ù;ià;2o;3;4{ ;50;/[o;:	;.@Ù;["li;ià;70;ià;T;	@;#i ;
+[o;";["margin-bottom;iâ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	20pxo;+;,o;-;." ;iä;/[o;0;/[o;1
+;.@;iä;2o;3;4{ ;50;/[o;:	;.@;["a;iä;70;iä;T;	@;#i ;
+[o;";["
+color;iã;	@;#i ;
+[ ;$;%;o;?	;"	text;iã;@"	text;	@o;";["text-decoration;iå;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;";["font-family;iç;	@;#i ;
+[ ;$;%;o;;; ;	@;"verdana, arial, serif;9["a;9["
+ul li;9["navo;
+;;;ií;	@;
+[ ;["/* main text styling */o;+;,o;-;." ;iì;/[o;0;/[o;1
+;.@:;iì;2o;3;4{ ;50;/[o;:	;.@:;["p;iì;70o;8;.@:;["main_text;iì;iì;T;	@;#i ;
+[o;";["
+float;iî;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["
+width;iï;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+345pxo;";["margin-right;iñ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+100pxo;";["font-size;ió;	@;#i ;
+[ ;$;%;o;;; ;	@;"	21pxo;";["font-family;iò;	@;#i ;
+[ ;$;%;o;?	;"dreamer;iò;@"dreamer;	@o;";["word-spacing;iô;	@;#i ;
+[ ;$;%;o;;; ;	@;"1pxo;";["line-height;iö;	@;#i ;
+[ ;$;%;o;;; ;	@;"	35pxo;";["position;iõ;	@;#i ;
+[ ;$;%;o;;; ;	@;"relativeo;";["top;iú;	@;#i ;
+[ ;$;%;o;;; ;	@;"	89pxo;+;,o;-;." ;iù;/[o;0;/[o;1
+;.@Ç;iù;2o;3;4{ ;50;/[o;:	;.@Ç;["strong;iù;70;iù;T;	@;#i ;
+[o;";["font-family;iû;	@;#i ;
+[ ;$;%;o;?	;"pristina;iû;@"pristina;	@o;";["font-size;iü;	@;#i ;
+[ ;$;%;o;;; ;	@;"	82pxo;";["line-height;i†;	@;#i ;
+[ ;$;%;o;;; ;	@;"	20pxo;";["position;i°;	@;#i ;
+[ ;$;%;o;;; ;	@;"absoluteo;";["margin-left;i¢;	@;#i ;
+[ ;$;%;o;;;<"
+-30px;i¢;	@;=[ ;i›;>["pxo;";["margin-top;i£;	@;#i ;
+[ ;$;%;o;;; ;	@;"	20px;9["strongo;+;,o;-;." ;i¶;/[o;0;/[o;1
+;.@∫;i¶;2o;3;4{ ;50;/[o;:	;.@∫;["strong;i¶;70o;8;.@∫;["last_quote;i¶;i¶;T;	@;#i ;
+[o;";["margin-left;iß;	@;#i ;
+[ ;$;%;o;;; ;	@;"0pxo;";["margin-top;i®;	@;#i ;
+[ ;$;%;o;;; ;	@;"	30px;9["strong.last_quote;9["p.main_texto;
+;;;i¨;	@;
+[ ;["/* slideshow styling */o;+;,o;-;." ;i≠;/[o;0;/[o;1
+;.@ﬂ;i≠;2o;3;4{ ;50;/[o:Sass::Selector::Id;.@ﬂ;["slideshow;i≠;i≠;T;	@;#i ;
+[
+o;";["position;iÆ;	@;#i ;
+[ ;$;%;o;;; ;	@;"relativeo;";["height;iØ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+629pxo;";["
+width;i∞;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+596pxo;";["z-index;i±;	@;#i ;
+[ ;$;%;o;;;<"-1;i±;	@;=[ ;i˙;>[ o;";["top;i≤;	@;#i ;
+[ ;$;%;o;;; ;	@;"	42px;9["#slideshowo;+;,o;-;." ;iµ;/[o;0;/[o;1
+;.@;iµ;2o;3;4{ ;50;/[o;E;.@;["slideshow;iµo;1
+;.@;iµ;2o;3;4{ ;50;/[o;:	;.@;["img;iµ;70;iµ;T;	@;#i ;
+[
+o;";["position;i∂;	@;#i ;
+[ ;$;%;o;;; ;	@;"absoluteo;";["top;i∑;	@;#i ;
+[ ;$;%;o;;; ;	@;"	38pxo;";["	left;i∏;	@;#i ;
+[ ;$;%;o;;; ;	@;"5pxo;";["z-index;iπ;	@;#i ;
+[ ;$;%;o;;; ;	@;"0o;";["display;i∫;	@;#i ;
+[ ;$;%;o;;; ;	@;"	none;9["#slideshow imgo;
+;;;iΩ;	@;
+[ ;["#/* navigation styling start */o;+;,o;-;." ;iæ;/[o;0;/[o;1
+;.@H;iæ;2o;3;4{ ;50;/[o;:	;.@H;["ul;iæ;70o;E;.@H;["accordion;iæ;iæ;T;	@;#i ;
+[
+o;";["
+width;iø;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+200pxo;";["margin-top;i¿;	@;#i ;
+[ ;$;%;o;;; ;	@;"	40pxo;";["
+float;i¡;	@;#i ;
+[ ;$;%;o;;; ;	@;"	lefto;";["position;i¬;	@;#i ;
+[ ;$;%;o;;; ;	@;"absoluteo;+;,o;-;." ;i√;/[o;0;/[o;1
+;.@q;i√;2o;3;4{ ;50;/[o;:	;.@q;["li;i√;70;i√;T;	@;#i ;
+[o;";["margin-bottom;iƒ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	20pxo;+;,o;-;." ;i≈;/[o;0;/[o;1
+;.@Ö;i≈;2o;3;4{ ;50;/[o;:	;.@Ö;["a;i≈;70;i≈;T;	@;#i ;
+[o;";["
+color;i∆;	@;#i ;
+[ ;$;%;o;?	;"	text;i∆;@"	text;	@o;";["text-decoration;i«;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;";["font-size;i»;	@;#i ;
+[ ;$;%;o;;; ;	@;"	14px;9["ao;+;,o;-;." ;i ;/[o;0;/[o;1
+;.@®;i ;2o;3;4{ ;50;/[o;:	;.@®;["ul;i ;70;i ;T;	@;#i ;
+[o;";["margin-left;iÀ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	10pxo;+;,o;-;." ;iÃ;/[o;0;/[o;1
+;.@º;iÃ;2o;3;4{ ;50;/[o;:	;.@º;["li;iÃ;70;iÃ;T;	@;#i ;
+[	o;";["margin-top;iÕ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	10pxo;";["margin-bottom;iŒ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	10pxo;+;,o;-;." ;iœ;/[o;0;/[o;1
+;.@÷;iœ;2o;3;4{ ;50;/[o;:	;.@÷;["a;iœ;70;iœ;T;	@;#i ;
+[o;";["
+color;i–;	@;#i ;
+[ ;$;%;o;?	;"	text;i–;@"	text;	@o;";["font-size;i—;	@;#i ;
+[ ;$;%;o;;; ;	@;"	12pxo;+;,o;-;." ;i“;/[o;0;/[o;1
+;.@Ò;i“;2o;3;4{ ;50;/[o;A;.@Ò;i“o;B
+;.@Ò;["
+hover;;C;i“;D0o;0;/[o;1
+;.@Ò;i“;2o;3;4{ ;50;/[o;A;.@Ò;i“o;8;.@Ò;["active;i“;i“;T;	@;#i ;
+[o;";["
+color;i”;	@;#i ;
+[ ;$;%;o;;; ;	@;"red;9["&:hover, &.active;9["ao;+;,o;-;." ;i÷;/[o;0;/[o;1
+;.@;i÷;2o;3;4{ ;50;/[o;:	;.@;["ul;i÷;70o;1
+;.@;i÷;2o;3;4{ ;50;/[o;:	;.@;["li;i÷;70o;1
+;.@;i÷;2o;3;4{ ;50;/[o;:	;.@;["a;i÷;70;i÷;T;	@;#i ;
+[o;";["
+color;i◊;	@;#i ;
+[ ;$;%;o;?	;"	text;i◊;@"	text;	@;9["ul li a;9["li;9["ul;9["li;9["ul#accordiono;
+;;;i›;	@;
+[ ;["!/* navigation styling end */o;
+;;;iﬂ;	@;
+[ ;["/* central bangle pic  */o;+;,o;-;." ;i‡;/[o;0;/[o;1
+;.@I;i‡;2o;3;4{ ;50;/[o;:	;.@I;["img;i‡;70o;8;.@I;["bangles;i‡;i‡;T;	@;#i ;
+[o;";["padding-left;i·;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+134pxo;";["padding-top;i‚;	@;#i ;
+[ ;$;%;o;;; ;	@;"	50pxo;";["margin-right;i„;	@;#i ;
+[ ;$;%;o;;; ;	@;"	70px;9["img.bangleso;
+;;;iÊ;	@;
+[ ;["/* footer styling */o;+;,o;-;." ;iÁ;/[o;0;/[o;1
+;.@r;iÁ;2o;3;4{ ;50;/[o;:	;.@r;["footer;iÁ;70;iÁ;T;	@;#i ;
+[o;";["margin-top;iË;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+144pxo;";["padding;iÈ;	@;#i ;
+[ ;$;%;o;;; ;	@;"30px 0o;+;,o;-;." ;iÍ;/[o;0;/[o;1
+;.@å;iÍ;2o;3;4{ ;50;/[o;:	;.@å;["p;iÍ;70;iÍ;T;	@;#i ;
+[
+o;";["text-align;iÎ;	@;#i ;
+[ ;$;%;o;;; ;	@;"centero;";["
+color;iÏ;	@;#i ;
+[ ;$;%;o;;; ;	@;"#a3a3a3o;";["font-family;iÌ;	@;#i ;
+[ ;$;%;o;;; ;	@;"copperplate, arialo;";["font-size;iÓ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	10pxo;";["text-transform;iÔ;	@;#i ;
+[ ;$;%;o;;; ;	@;"uppercase;9["p;9["footero;
+;;;iÛ;	@;
+[ ;[" /* end of footer styling */o;
+;;;iı;	@;
+[ ;[")/* ---------- ABOUT US ---------- */o;+;,o;-;." ;iˆ;/[o;0;/[o;1
+;.@ƒ;iˆ;2o;3;4{ ;50;/[o;8;.@ƒ;["inside;iˆo;1
+;.@ƒ;iˆ;2o;3;4{ ;50;/[o;:	;.@ƒ;["nav;iˆ;70;iˆ;T;	@;#i ;
+[o;";["
+width;i˜;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+230pxo;";["
+float;i¯;	@;#i ;
+[ ;$;%;o;;; ;	@;"	left;9[".inside navo;+;,o;-;." ;i˚;/[o;0;/[o;1
+;.@Á;i˚;2o;3;4{ ;50;/[o;8;.@Á;["inside;i˚o;1
+;.@Á;i˚;2o;3;4{ ;50;/[o;:	;.@Á;["section;i˚;70o;8;.@Á;["some_text;i˚;i˚;T;	@;#i ;
+[o;";["
+width;i¸;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+375pxo;";["
+float;i˝;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;+;,o;-;." ;i˛;/[o;0;/[o;1
+;.@;i˛;2o;3;4{ ;50;/[o;:	;.@;["p;i˛;70o;8;.@;["main_text;i˛;i˛;T;	@;#i ;
+[	o;";["margin-right;iˇ;	@;#i ;
+[ ;$;%;o;;; ;	@;"0pxo;";["top;i ;	@;#i ;
+[ ;$;%;o;;; ;	@;"0o;";["
+width;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+297pxo;";["margin-right;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"	63px;9["p.main_text;9[".inside section.some_texto;+;,o;-;." ;i;/[o;0;/[o;1
+;.@8;i;2o;3;4{ ;50;/[o;8;.@8;["inside;io;1
+;.@8;i;2o;3;4{ ;50;/[o;:	;.@8;["section;i;70o;1
+;.@8;i;2o;3;4{ ;50;/[o;:	;.@8;["p;i;70o;8;.@8;["main_text;i;i;T;	@;#i ;
+[o;";["margin-top;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"	40px;9[" .inside section p.main_texto;+;,o;-;." ;i
+;/[o;0;/[o;1
+;.@_;i
+;2o;3;4{ ;50;/[o;8;.@_;["inside;i
+o;1
+;.@_;i
+;2o;3;4{ ;50;/[o;:	;.@_;["img;i
+;70o;8;.@_;["bangles;i
+;i
+;T;	@;#i ;
+[	o;";["padding-left;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"0o;";["padding-top;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"0o;";["
+float;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["margin-top;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"	34px;9[".inside img.bangleso;+;,o;-;." ;i;/[o;0;/[o;1
+;.@ë;i;2o;3;4{ ;50;/[o;:	;.@ë;["section;i;70o;8;.@ë;["
+about;i;i;T;	@;#i ;
+[o;";["
+width;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+800pxo;";["background-color;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"#494949o;";["background-color;i;	@;#i ;
+[ ;$;%;o;&;"	rgba;i;'{ ;	@;(0;)[	o;;;<"255;i;	@;=@;iˇ;>[ o;;;<"255;i;	@;=@;iˇ;>[ o;;;<"255;i;	@;=@;iˇ;>[ o;;;<"0.1;i;	@;=@;f0.10000000000000001 ôö;>[ o;";["margin;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"20px auto 0 139pxo;";["padding;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"28px 0 10px 0o;+;,o;-;." ;i;/[o;0;/[o;1
+;.@œ;i;2o;3;4{ ;50;/[o;:	;.@œ;["h1;i;70;i;T;	@;#i ;
+[o;";["font-family;i;	@;#i ;
+[ ;$;%;o;?	;"	bloc;i;@"	bloc;	@o;";["font-size;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"	24pxo;";["font-weight;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"	boldo;";["
+color;i;	@;#i ;
+[ ;$;%;o;?	;"inside-text;i;@"inside_text;	@o;";["padding;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"0 32pxo;";["margin-bottom;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"	20px;9["h1o;+;,o;-;." ;i;/[o;0;/[o;1
+;.@;i;2o;3;4{ ;50;/[o;:	;.@;["p;i;70;i;T;	@;#i ;
+[o;";["
+color;i ;	@;#i ;
+[ ;$;%;o;?	;"half-white;i ;@"half_white;	@o;";["padding;i!;	@;#i ;
+[ ;$;%;o;;; ;	@;"0 32pxo;";["font-family;i";	@;#i ;
+[ ;$;%;o;;; ;	@;"Tahoma, Geneva, sans-serifo;";["line-height;i#;	@;#i ;
+[ ;$;%;o;;; ;	@;"	30pxo;";["letter-spacing;i$;	@;#i ;
+[ ;$;%;o;;; ;	@;"1pxo;";["font-size;i%;	@;#i ;
+[ ;$;%;o;;; ;	@;"	12pxo;";["margin-bottom;i&;	@;#i ;
+[ ;$;%;o;;; ;	@;"	22pxo;+;,o;-;." ;i';/[o;0;/[o;1
+;.@>;i';2o;3;4{ ;50;/[o;:	;.@>;["img;i';70o;8;.@>;["about_pic;i';i';T;	@;#i ;
+[	o;";["
+float;i(;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["border;i);	@;#i ;
+[ ;$;%;o;;; ;	@;"6px solid #686868o;";["margin-top;i*;	@;#i ;
+[ ;$;%;o;;; ;	@;"	22pxo;";["margin-left;i+;	@;#i ;
+[ ;$;%;o;;; ;	@;"	30px;9["img.about_pico;+;,o;-;." ;i-;/[o;0;/[o;1
+;.@i;i-;2o;3;4{ ;50;/[o;:	;.@i;["strong;i-;70;i-;T;	@;#i ;
+[o;";["font-weight;i.;	@;#i ;
+[ ;$;%;o;;; ;	@;"	bold;9["strong;9["po;+;,o;-;." ;i1;/[o;0;/[o;1
+;.@Å;i1;2o;3;4{ ;50;/[o;:	;.@Å;["p;i1;70o;8;.@Å;["about_last;i1;i1;T;	@;#i ;
+[o;";["margin-bottom;i2;	@;#i ;
+[ ;$;%;o;;; ;	@;"0px;9["p.about_lasto;+;,o;-;." ;i4;/[o;0;/[o;1
+;.@ö;i4;2o;3;4{ ;50;/[o;:	;.@ö;["ul;i4;70o;8;.@ö;["
+about;i4;i4;T;	@;#i ;
+[o;";["margin-top;i5;	@;#i ;
+[ ;$;%;o;;; ;	@;"	00pxo;";["margin-bottom;i6;	@;#i ;
+[ ;$;%;o;;; ;	@;"	20pxo;+;,o;-;." ;i7;/[o;0;/[o;1
+;.@∑;i7;2o;3;4{ ;50;/[o;:	;.@∑;["li;i7;70;i7;T;	@;#i ;
+[
+o;";["
+color;i8;	@;#i ;
+[ ;$;%;o;?	;"half-white;i8;@"half_white;	@o;";["padding;i9;	@;#i ;
+[ ;$;%;o;;; ;	@;"0 32pxo;";["font-family;i:;	@;#i ;
+[ ;$;%;o;?	;"
+aller;i:;@"
+aller;	@o;";["line-height;i;;	@;#i ;
+[ ;$;%;o;;; ;	@;"	30pxo;";["font-size;i<;	@;#i ;
+[ ;$;%;o;;; ;	@;"	12px;9["li;9["ul.abouto;+;,o;-;." ;i@;/[o;0;/[o;1
+;.@È;i@;2o;3;4{ ;50;/[o;:	;.@È;["p;i@;70o;8;.@È;["last-child;i@;i@;T;	@;#i ;
+[o;";["margin-bottom;iA;	@;#i ;
+[ ;$;%;o;;; ;	@;"0;9["p.last-child;9["section.abouto;
+;;;iG;	@;
+[ ;["?/* -------------------- CONTACT US -------------------- */o;+;,o;-;." ;iH;/[o;0;/[o;1
+;.@	;iH;2o;3;4{ ;50;/[o;:	;.@	;["
+aside;iH;70o;8;.@	;["contact;iH;iH;T;	@;#i ;
+[	o;";["
+width;iI;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+202pxo;";["
+float;iJ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	lefto;+;,o;-;." ;iK;/[o;0;/[o;1
+;.@%	;iK;2o;3;4{ ;50;/[o;:	;.@%	;["ul;iK;70;iK;T;	@;#i ;
+[	o;";["margin-left;iL;	@;#i ;
+[ ;$;%;o;;; ;	@;"	32pxo;";["margin-top;iM;	@;#i ;
+[ ;$;%;o;;; ;	@;"	36pxo;+;,o;-;." ;iN;/[o;0;/[o;1
+;.@?	;iN;2o;3;4{ ;50;/[o;:	;.@?	;["li;iN;70;iN;T;	@;#i ;
+[
+o;";["
+color;iO;	@;#i ;
+[ ;$;%;o;?	;"half-white;iO;@"half_white;	@o;";["margin-bottom;iP;	@;#i ;
+[ ;$;%;o;;; ;	@;"	10pxo;";["font-family;iQ;	@;#i ;
+[ ;$;%;o;?	;"
+aller;iQ;@"
+aller;	@o;";["font-size;iR;	@;#i ;
+[ ;$;%;o;;; ;	@;"	12pxo;+;,o;-;." ;iS;/[o;0;/[o;1
+;.@g	;iS;2o;3;4{ ;50;/[o;:	;.@g	;["ul;iS;70;iS;T;	@;#i ;
+[o;";["margin-left;iT;	@;#i ;
+[ ;$;%;o;;; ;	@;"0pxo;";["margin-top;iU;	@;#i ;
+[ ;$;%;o;;; ;	@;"0px;9["ul;9["lio;+;,o;-;." ;iX;/[o;0;/[o;1
+;.@Ö	;iX;2o;3;4{ ;50;/[o;:	;.@Ö	;["	span;iX;70o;8;.@Ö	;["contact_header;iX;iX;T;	@;#i ;
+[	o;";["display;iY;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+blocko;";["font-size;iZ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	14pxo;";["margin-bottom;i[;	@;#i ;
+[ ;$;%;o;;; ;	@;"	10pxo;";["margin-top;i\;	@;#i ;
+[ ;$;%;o;;; ;	@;"	20px;9["span.contact_header;9["ulo;+;,o;-;." ;i_;/[o;0;/[o;1
+;.@≤	;i_;2o;3;4{ ;50;/[o;:	;.@≤	;["a;i_;70;i_;T;	@;#i ;
+[o;";["
+color;i`;	@;#i ;
+[ ;$;%;o;?	;"half-white;i`;@"half_white;	@;9["a;9["aside.contacto;+;,o;-;." ;id;/[o;0;/[o;1
+;.@À	;id;2o;3;4{ ;50;/[o;:	;.@À	;["section;id;70o;8;.@À	;["	form;id;id;T;	@;#i ;
+[
+o;";["
+width;ie;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+590pxo;";["
+float;if;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;+;,o;-;." ;ig;/[o;0;/[o;1
+;.@Ë	;ig;2o;3;4{ ;50;/[o;:	;.@Ë	;["ul;ig;70;ig;T;	@;#i ;
+[o;";["padding-left;ih;	@;#i ;
+[ ;$;%;o;;; ;	@;"	22pxo;+;,o;-;." ;ii;/[o;0;/[o;1
+;.@¸	;ii;2o;3;4{ ;50;/[o;:	;.@¸	;["li;ii;70;ii;T;	@;#i ;
+[o;";["margin-bottom;ij;	@;#i ;
+[ ;$;%;o;;; ;	@;"	14pxo;";["
+color;ik;	@;#i ;
+[ ;$;%;o;;; ;	@;"#beb1a5o;";["font-size;il;	@;#i ;
+[ ;$;%;o;;; ;	@;"	12pxo;+;,o;-;." ;im;/[o;0;/[o;1
+;.@
+;im;2o;3;4{ ;50;/[o;:	;.@
+;["
+input;im;70;im;T;	@;#i ;
+[o;";["
+width;in;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+158pxo;";["height;io;	@;#i ;
+[ ;$;%;o;;; ;	@;"0pxo;";["
+color;ip;	@;#i ;
+[ ;$;%;o;?	;"half-white;ip;@"half_white;	@o;";["font-size;iq;	@;#i ;
+[ ;$;%;o;;; ;	@;"	11pxo;";["padding;ir;	@;#i ;
+[ ;$;%;o;;; ;	@;"10px 10pxo;";["border;is;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;";["background-color;it;	@;#i ;
+[ ;$;%;o;;; ;	@;"	#333o;";["vertical-align;iu;	@;#i ;
+[ ;$;%;o;;; ;	@;"middle;9["
+inputo;+;,o;-;." ;iw;/[o;0;/[o;1
+;.@]
+;iw;2o;3;4{ ;50;/[o;:	;.@]
+;["textarea;iw;70;iw;T;	@;#i ;
+[
+o;";["
+width;ix;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+430pxo;";["background-color;iy;	@;#i ;
+[ ;$;%;o;;; ;	@;"	#333o;";["border;iz;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;";["
+color;i{;	@;#i ;
+[ ;$;%;o;?	;"half-white;i{;@"half_white;	@o;";["padding;i|;	@;#i ;
+[ ;$;%;o;;; ;	@;"	10px;9["textareao;+;,o;-;." ;i~;/[o;0;/[o;1
+;.@å
+;i~;2o;3;4{ ;50;/[o;:	;.@å
+;["
+label;i~;70o;8;.@å
+;["message;i~;i~;T;	@;#i ;
+[o;";["vertical-align;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"top;9["label.messageo;+;,o;-;." ;iÅ;/[o;0;/[o;1
+;.@•
+;iÅ;2o;3;4{ ;50;/[o;:	;.@•
+;["
+input;iÅ;70o;E;.@•
+;["submit;iÅ;iÅ;T;	@;#i ;
+[
+o;";["margin-left;iÇ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+100pxo;";["background-color;iÉ;	@;#i ;
+[ ;$;%;o;;; ;	@;"redo;";["
+color;iÑ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	#fffo;";["
+width;iÖ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	63pxo;";["height;iÜ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	30px;9["input#submit;9["li;9["ulo;+;,o;-;." ;iã;/[o;0;/[o;1
+;.@⁄
+;iã;2o;3;4{ ;50;/[o;:	;.@⁄
+;["h2;iã;70;iã;T;	@;#i ;
+[o;";["
+color;iå;	@;#i ;
+[ ;$;%;o;?	;"half-white;iå;@"half_white;	@o;";["font-size;iç;	@;#i ;
+[ ;$;%;o;;; ;	@;"	14pxo;";["font-family;ié;	@;#i ;
+[ ;$;%;o;?	;"
+aller;ié;@"
+aller;	@o;";["font-weight;iè;	@;#i ;
+[ ;$;%;o;;; ;	@;"regularo;";["padding-left;iê;	@;#i ;
+[ ;$;%;o;;; ;	@;"	22pxo;";["margin-top;ië;	@;#i ;
+[ ;$;%;o;;; ;	@;"	35px;9["h2o;+;,o;-;." ;iì;/[o;0;/[o;1
+;.@;iì;2o;3;4{ ;50;/[o;:	;.@;["p;iì;70;iì;T;	@;#i ;
+[o;";["padding;iî;	@;#i ;
+[ ;$;%;o;;; ;	@;"0 22px;9["p;9["section.formo;
+;;;iò;	@;
+[ ;["L/* -------------------- product gallery styling -------------------- */o;+;,o;-;." ;iô;/[o;0;/[o;1
+;.@,;iô;2o;3;4{ ;50;/[o;:	;.@,;["section;iô;70o;8;.@,;["gallery;iô;iô;T;	@;#i ;
+[o;";["
+width;iö;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+830pxo;";["min-height;iõ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+638pxo;";["
+float;iú;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["margin-top;iù;	@;#i ;
+[ ;$;%;o;;; ;	@;"	40pxo;+;,o;-;." ;iû;/[o;0;/[o;1
+;.@U;iû;2o;3;4{ ;50;/[o;:	;.@U;["h1;iû;70;iû;T;	@;#i ;
+[o;";["margin-top;iü;	@;#i ;
+[ ;$;%;o;;; ;	@;"	24pxo;";["font-family;i†;	@;#i ;
+[ ;$;%;o;?	;"	bloc;i†;@"	bloc;	@o;";["font-size;i°;	@;#i ;
+[ ;$;%;o;;; ;	@;"	38px;9["h1o;+;,o;-;." ;i§;/[o;0;/[o;1
+;.@x;i§;2o;3;4{ ;50;/[o;:	;.@x;["p;i§;70;i§;T;	@;#i ;
+[	o;";["margin-top;i•;	@;#i ;
+[ ;$;%;o;;; ;	@;"	22pxo;";["padding-right;i¶;	@;#i ;
+[ ;$;%;o;;; ;	@;"	80pxo;";["line-height;iß;	@;#i ;
+[ ;$;%;o;;; ;	@;"	18pxo;+;,o;-;." ;i®;/[o;0;/[o;1
+;.@ò;i®;2o;3;4{ ;50;/[o;A;.@ò;i®o;8;.@ò;["mail_text;i®;i®;T;	@;#i ;
+[o;";["padding-right;i©;	@;#i ;
+[ ;$;%;o;;; ;	@;"0pxo;";["
+clear;i™;	@;#i ;
+[ ;$;%;o;;; ;	@;"	botho;+;,o;-;." ;i´;/[o;0;/[o;1
+;.@≥;i´;2o;3;4{ ;50;/[o;:	;.@≥;["a;i´;70;i´;T;	@;#i ;
+[o;";["
+color;i¨;	@;#i ;
+[ ;$;%;o;?	;"half-white;i¨;@"half_white;	@o;";["text-decoration;i≠;	@;#i ;
+[ ;$;%;o;;; ;	@;"	none;9["a;9["&.mail_text;9["po;+;,o;-;." ;i≤;/[o;0;/[o;1
+;.@‘;i≤;2o;3;4{ ;50;/[o;:	;.@‘;["p;i≤;70o;8;.@‘;["rollover;i≤;i≤;T;	@;#i ;
+[	o;";["
+float;i≥;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["margin-right;i¥;	@;#i ;
+[ ;$;%;o;;;<"
+-18px;i¥;	@;=[ ;iÈ;>["pxo;";["position;iµ;	@;#i ;
+[ ;$;%;o;;; ;	@;"relativeo;";["top;i∂;	@;#i ;
+[ ;$;%;o;;;<"
+-35px;i∂;	@;=[ ;iÿ;>["px;9["p.rollovero;
+;;;iπ;	@;
+[ ;[" /* gallery content start */o;+;,o;-;." ;i∫;/[o;0;/[o;1
+;.@	;i∫;2o;3;4{ ;50;/[o;:	;.@	;["section;i∫;70o;8;.@	;["gallery_content;i∫;i∫;T;	@;#i ;
+[o;";["margin-top;iª;	@;#i ;
+[ ;$;%;o;;; ;	@;"	40pxo;+;,o;-;." ;iº;/[o;0;/[o;1
+;.@ ;iº;2o;3;4{ ;50;/[o;:	;.@ ;["div;iº;70o;8;.@ ;["product_list;iº;iº;T;	@;#i ;
+[o;";["
+width;iΩ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+382pxo;";["
+float;iæ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	lefto;+;,o;-;." ;iø;/[o;0;/[o;1
+;.@=;iø;2o;3;4{ ;50;/[o;:	;.@=;["ul;iø;70o;1
+;.@=;iø;2o;3;4{ ;50;/[o;:	;.@=;["li;iø;70;iø;T;	@;#i ;
+[
+o;";["
+float;i¿;	@;#i ;
+[ ;$;%;o;;; ;	@;"	lefto;";["
+width;i¡;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+125pxo;";["text-align;i¬;	@;#i ;
+[ ;$;%;o;;; ;	@;"centero;";["margin-bottom;i√;	@;#i ;
+[ ;$;%;o;;; ;	@;"	36pxo;+;,o;-;." ;iƒ;/[o;0;/[o;1
+;.@j;iƒ;2o;3;4{ ;50;/[o;:	;.@j;["img;iƒ;70;iƒ;T;	@;#i ;
+[o;";["display;i≈;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+blocko;";["margin-bottom;i∆;	@;#i ;
+[ ;$;%;o;;; ;	@;"	25pxo;";["cursor;i«;	@;#i ;
+[ ;$;%;o;;; ;	@;"pointer;9["img;9["
+ul li;9["div.product_listo;+;,o;-;." ;iÃ;/[o;0;/[o;1
+;.@ê;iÃ;2o;3;4{ ;50;/[o;:	;.@ê;["
+aside;iÃ;70o;8;.@ê;["product_zoom;iÃ;iÃ;T;	@;#i ;
+[	o;";["
+width;iÕ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+400pxo;";["
+float;iŒ;	@;#i ;
+[ ;$;%;o;;; ;	@;"
+righto;";["position;iœ;	@;#i ;
+[ ;$;%;o;;; ;	@;"relativeo;";["top;i–;	@;#i ;
+[ ;$;%;o;;;<"
+-25px;i–;	@;=[ ;i‚;>["px;9["aside.product_zoom;9["section.gallery_contento;
+;;;i”;	@;
+[ ;["/* gallery content end */;9["section.galleryo;
+;;;i÷;	@;
+[ ;["S/* -------------------- end of product gallery styling -------------------- */o;
+;:silent;iÿ;	@;
+[ ;["'/* google language tool styling */o;+;,o;-;." ;iŸ;/[o;0;/[o;1
+;.@Œ;iŸ;2o;3;4{ ;50;/[o;8;.@Œ;["goog-te-gadget-simple;iŸ;iŸ;T;	@;#i ;
+[o;";["background-color;i⁄;	@;#i ;
+[ ;$;%;o;;; ;	@;"#000 !importanto;";["border;i€;	@;#i ;
+[ ;$;%;o;;; ;	@;"none !important;9[".goog-te-gadget-simpleo;+;,o;-;." ;iﬁ;/[o;0;/[o;1
+;.@Í;iﬁ;2o;3;4{ ;50;/[o;8;.@Í;["goog-te-gadget-simple;iﬁo;1
+;.@Í;iﬁ;2o;3;4{ ;50;/[o;8;.@Í;["goog-te-menu-value;iﬁo;1
+;.@Í;iﬁ;2o;3;4{ ;50;/[o;:	;.@Í;["	span;iﬁ;70;iﬁ;T;	@;#i ;
+[o;";["
+color;iﬂ;	@;#i ;
+[ ;$;%;o;?	;"	text;iﬂ;@"	text;	@;9["4.goog-te-gadget-simple .goog-te-menu-value spano;+;,o;-;." ;i‚;/[o;0;/[o;1
+;.@;i‚;2o;3;4{ ;50;/[o;8;.@;["goog-te-gadget-icon;i‚;i‚;T;	@;#i ;
+[o;";["display;i„;	@;#i ;
+[ ;$;%;o;;; ;	@;"	none;9[".goog-te-gadget-icono;+;,o;-;." ;iÊ;/[o;0;/[o;1
+;.@%;iÊ;2o;3;4{ ;50;/[o;:	;.@%;["iframe;iÊ;70o;8;.@%;["goog-te-banner-frame;iÊ;iÊ;T;	@;#i ;
+[o;";["position;iÁ;	@;#i ;
+[ ;$;%;o;;; ;	@;"absoluteo;";["display;iË;	@;#i ;
+[ ;$;%;o;;; ;	@;"	none;9[" iframe.goog-te-banner-frameo;
+;;F;iÎ;	@;
+[ ;["/* new styling */o;+;,o;-;." ;iÏ;/[o;0;/[o;1
+;.@H;iÏ;2o;3;4{ ;50;/[o;E;.@H;["google_translate_element;iÏ;iÏ;T;	@;#i ;
+[o;";["position;iÌ;	@;#i ;
+[ ;$;%;o;;; ;	@;"absolute !importanto;";["
+right;iÓ;	@;#i ;
+[ ;$;%;o;;; ;	@;"0;9["#google_translate_elemento;+;,o;-;." ;iÒ;/[o;0;/[o;1
+;.@d;iÒ;2o;3;4{ ;50;/[o;8;.@d;["goog-logo-link;iÒ;iÒ;T;	@;#i ;
+[o;";["display;iÚ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	none;9[".goog-logo-linko;+;,o;-;." ;iı;/[o;0;/[o;1
+;.@z;iı;2o;3;4{ ;50;/[o;:	;.@z;["select;iı;70o;8;.@z;["goog-te-combo;iı;iı;T;	@;#i ;
+[o;";["background;iˆ;	@;#i ;
+[ ;$;%;o;;; ;	@;"#000000o;";["
+color;i˜;	@;#i ;
+[ ;$;%;o;?	;"	text;i˜;@"	text;	@o;";["padding;i¯;	@;#i ;
+[ ;$;%;o;;; ;	@;"5pxo;";["border;i˘;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;";["border-collapse;i˙;	@;#i ;
+[ ;$;%;o;;; ;	@;"collapseo;";["outline;i˚;	@;#i ;
+[ ;$;%;o;;; ;	@;"	noneo;";["box-shadow;i¸;	@;#i ;
+[ ;$;%;o;;; ;	@;"0 0 0 #000000o;+;,o;-;." ;i˝;/[o;0;/[o;1
+;.@∂;i˝;2o;3;4{ ;50;/[o;:	;.@∂;["option;i˝;70;i˝;T;	@;#i ;
+[o;";["margin-bottom;i˛;	@;#i ;
+[ ;$;%;o;;; ;	@;"3pxo;";["padding;iˇ;	@;#i ;
+[ ;$;%;o;;; ;	@;"2px 10pxo;";["border;i ;	@;#i ;
+[ ;$;%;o;;; ;	@;"	none;9["option;9["select.goog-te-comboo;+;,o;-;." ;i;/[o;0;/[o;1
+;.@⁄;i;2o;3;4{ ;50;/[o;8;.@⁄;["goog-te-gadget;i;i;T;	@;#i ;
+[o;";["
+color;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"#000000 !importanto;+;,o;-;." ;i;/[o;0;/[o;1
+;.@Ó;i;2o;3;4{ ;50;/[o;:	;.@Ó;["div;i;70o;0;/[o;1
+;.@Ó;i;2o;3;4{ ;50;/[o;:	;.@Ó;["	span;i;70;i;T;	@;#i ;
+[o;";["border;i;	@;#i ;
+[ ;$;%;o;;; ;	@;"!1px solid #000000 !importanto;";["box-shadow;i;	@;#i ;
+[ ;$;%;o;;; ;	@;" 0px 0px 0px #000 !important;9["div, span;9[".goog-te-gadget

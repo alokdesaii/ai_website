@@ -1,0 +1,522 @@
+/* Welcome to Compass.
+ * In this file you should write your main styles. (or centralize your imports)
+ * Import this file using the following HTML or equivalent:
+ * <link href="/stylesheets/screen.css" media="screen, projection" rel="stylesheet" type="text/css" /> */
+
+@import "compass/reset";
+@import "compass/css3";
+/*variable & mixin declarations */
+$text: #727272;
+$links: #ed1c24;
+$half-white: #a3a3a3;
+$inside-text: #b1b1b1;
+$aller: 'Allerta', sans-serif;
+$marie: 'StMarieThin', Arial, sans-serif;
+$pristina: 'Pristina-Regular', Georgia, sans-serif;
+$dreamer: 'DreamerOne', Georgia, sans-serif;
+$bloc:'!TheBlackBloc-Bold', Georgia, sans-serif;
+
+/* font-face declarations */
+@font-face {
+	font-family: 'DreamerOne';
+	src: url('../fonts/dfdro__i.eot');
+	src: url('../fonts/dfdro__i.eot?#iefix') format('embedded-opentype'), url('../fonts/dfdro__i.woff') format('woff'), url('../fonts/dfdro__i.ttf') format('truetype'), url('../fonts/dfdro__i.svg#dfdro__i') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Pristina-Regular';
+	src: url('../fonts/pristina.eot');
+	src: url('../fonts/pristina.eot?#iefix') format('embedded-opentype'), url('../fonts/pristina.woff') format('woff'), url('../fonts/pristina.ttf') format('truetype'), url('../fonts/pristina.svg#pristina') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: '!TheBlackBloc-Bold';
+	src: url('../fonts/!theblackbloc-bold.eot');
+	src: url('../fonts/!theblackbloc-bold.eot?#iefix') format('embedded-opentype'), url('../fonts/!theblackbloc-bold.woff') format('woff'), url('../fonts/!theblackbloc-bold.ttf') format('truetype'), url('../fonts/!theblackbloc-bold.svg#!theblackbloc-bold') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+/* basic rules */ 
+* {
+	margin: 0;
+	padding: 0;
+ 	.clear {
+ 			clear: both;
+	}
+	vertical-align:baseline;
+}
+
+body {
+	background: #000 url('../images/bg_body.png') no-repeat center 0px;
+ 	.wrapper {
+ 		width: 1065px;
+ 		margin: 0 auto;
+ 	 	position:relative;
+	}
+ 	color:$text;
+ 	font-family:SegoeUI, arial, serif;
+ 	font-size:14px;
+ 	top:0 !important;
+}
+
+header.lang_search {
+	margin-top: 18px;
+	text-align: right;
+ 	ul li {
+ 	display: inline;
+ 	margin-right: 6px;
+ 	padding-right: 6px;
+ 	border-right: 1px solid $text;
+ 	a {
+ 	   color: $links;
+ 	   font-size: 14px;
+       text-decoration: none;
+ 	   &:hover, &.active {
+ 						  color:$links;
+      }
+}
+ &.omega {
+ border-right: none;
+ padding-right: 0;
+}
+}
+
+ul input {
+	width: 153px;
+	padding: 8px 20px;
+	font-size: 14px;
+	background: #333 url('../images/bg_search_box.png');
+	border: none;
+}
+
+}
+
+-webkit-input-placeholder {
+	color:#545454 !important;
+}
+
+/* bottom header styling */  
+div.left {
+	width: 49%;
+	float: left;
+}
+
+div.right {
+	width: 50%;
+	float: right;
+	text-align: right;
+	padding: 21px 0;
+ ul {
+ float: right;
+ li {
+ display: inline;
+ margin-left: 2px;
+}
+}
+
+span {
+	text-transform: uppercase;
+	position: relative;
+	top: 5px;
+	padding-right: 5px;
+}
+}
+
+/* main content styling starts from here */
+/* main nav */
+nav {
+	margin-top: 40px;
+	width: 230px;
+	position: relative;
+ ul li {
+ margin-bottom: 20px;
+ 	a {
+ 	   color: $text;
+ 	   text-decoration: none;
+ 	   font-family: verdana, arial, serif;
+	   }
+    }
+}
+
+/* main text styling */
+p.main_text {
+	float: right;
+	width: 345px;
+	margin-right: 100px;
+	font-size: 21px;
+ 	font-family: $dreamer;
+	word-spacing: 1px;
+	line-height: 35px;
+	position: relative;
+	top: 89px;
+ 	strong {
+ 			font-family: $pristina;
+ 			font-size: 82px;
+ 			line-height: 20px;
+ 			position: absolute;
+ 			margin-left: -30px;
+ 			margin-top: 20px;
+}
+
+strong.last_quote {
+	margin-left: 0px;
+	margin-top: 30px;
+	}
+}
+
+/* slideshow styling */
+#slideshow {
+	position: relative;
+	height: 629px;
+	width: 596px;
+	z-index: -1;
+	top: 42px;
+}
+
+#slideshow img {
+	position: absolute;
+	top: 38px;
+	left: 5px;
+	z-index: 0;
+	display:none;
+}
+
+/* navigation styling start */
+ul#accordion {
+	width: 200px;
+	margin-top: 40px;
+	float: left;
+	position:absolute;
+	li {
+		margin-bottom: 20px;
+		a {
+			color: $text;
+			text-decoration: none;
+			font-size: 14px;
+		}
+		ul {
+			margin-left:10px;
+			li {
+				margin-top: 10px;
+				margin-bottom: 10px;
+				a {
+					color: $text;
+					font-size: 12px;
+					&:hover, &.active {
+						color:red;
+					}
+				}
+				ul li a {
+					color: $text;
+				}
+			} 
+		}
+	}
+}
+/* navigation styling end */
+
+/* central bangle pic  */
+img.bangles {
+	padding-left: 134px;
+	padding-top: 50px;
+	margin-right:70px;
+}
+
+/* footer styling */
+footer {
+		margin-top: 144px;
+		padding: 30px 0;
+ 		p {
+ 		   text-align: center;
+ 		   color: #a3a3a3;
+ 		   font-family: copperplate, arial;
+ 		   font-size: 10px;
+ 	       text-transform: uppercase;
+       }
+}
+
+/* end of footer styling */
+
+/* ---------- ABOUT US ---------- */
+.inside nav {
+	width: 230px;
+	float: left;
+}
+
+.inside section.some_text {
+	width: 375px;
+	float: right;
+ 	p.main_text {
+ 		margin-right: 0px;
+ 		top:0;
+ 		width: 297px;
+ 		margin-right: 63px;
+	}
+}
+
+.inside section p.main_text {
+	margin-top: 40px;
+}
+
+.inside img.bangles {
+	padding-left: 0;
+	padding-top: 0;
+	float: right;
+	margin-top: 34px;
+}
+
+section.about {
+	width: 800px;
+	background-color: #494949;
+	background-color: rgba(255, 255, 255, .10);
+	margin: 20px auto 0 139px;
+	padding: 28px 0 10px 0;
+	h1 {
+	 font-family: $bloc;
+	 font-size: 24px;
+	 font-weight: bold;
+	 color: $inside-text;
+	 padding: 0 32px;
+	 margin-bottom:20px;
+	}
+	p {
+ 	color: $half-white;
+	padding: 0 32px;
+ 	font-family:Tahoma, Geneva, sans-serif;;
+	line-height: 30px;
+	letter-spacing:1px;
+	font-size: 12px;
+	margin-bottom: 22px;
+ 	img.about_pic {
+ 					float: right;
+ 					border: 6px solid #686868;
+ 					margin-top: 22px;
+					margin-left: 30px;
+	}
+	strong {
+		font-weight:bold;
+	}
+}
+p.about_last {
+	margin-bottom: 0px;
+}
+ul.about {
+	margin-top:00px;
+	margin-bottom:20px;
+	li {
+		color: $half-white;
+		padding: 0 32px;
+		font-family: $aller;
+		line-height:30px;
+		font-size:12px;
+	}
+}
+
+p.last-child {
+	margin-bottom: 0;
+}
+}
+
+
+
+/* -------------------- CONTACT US -------------------- */
+aside.contact {
+	width: 202px;
+	float: left;
+ 	ul {
+ 		margin-left: 32px;
+ 		margin-top: 36px;
+ 		li {
+ 			color: $half-white;
+ 			margin-bottom: 10px;
+ 			font-family: $aller;
+ 			font-size: 12px;
+ 			ul {
+ 				margin-left:0px;
+ 				margin-top:0px;
+ 			}
+		}
+		span.contact_header {
+			display:block;
+			font-size:14px;
+			margin-bottom:10px;
+			margin-top:20px;
+		}
+	}
+	a {
+		color: $half-white;
+	}
+}
+
+section.form {
+	width: 590px;
+	float: right;
+ 	ul {
+ 		padding-left: 22px;
+ 		li {
+ 			margin-bottom: 14px;
+ 			color: #beb1a5;
+ 			font-size: 12px;
+ 			input {
+ 					width: 158px;
+ 					height: 0px;
+ 					color: $half-white;
+ 					font-size: 11px;
+ 					padding: 10px 10px;
+ 					border: none;
+ 					background-color: #333;
+ 					vertical-align:middle;
+			}
+ 			textarea {
+ 					   width: 430px;
+ 					   background-color: #333;
+ 					   border: none;
+ 					   color:$half-white;
+ 					   padding:10px;
+					}
+ label.message {
+ vertical-align: top;
+}
+ input#submit {
+ 		margin-left: 100px;
+ 		background-color:red;
+ 		color:#fff;
+ 		width:63px;
+ 		height:30px;
+	}
+}
+}
+
+h2 {
+	color: $half-white;
+	font-size: 14px;
+ 	font-family: $aller;
+	font-weight: regular;
+	padding-left: 22px;
+	margin-top: 35px;
+	}
+	p {
+		padding: 0 22px;
+	}
+}
+
+/* -------------------- product gallery styling -------------------- */
+section.gallery {
+	width: 830px;
+	min-height:638px;
+	float: right;
+	margin-top: 40px;
+ h1 {
+ margin-top: 24px;
+ font-family: $bloc;
+ font-size: 38px;
+}
+
+p {
+	margin-top: 22px;
+	padding-right: 80px;
+	line-height: 18px;
+	&.mail_text {
+		padding-right:0px;
+		clear:both;
+		a {
+			color:$half-white;
+			text-decoration:none;
+		} 
+	}
+}
+
+p.rollover {
+	float:right;
+	margin-right:45px;
+	position:relative;
+	top:-35px;
+}
+
+/* gallery content start */
+section.gallery_content {
+	margin-top: 40px;
+ 	div.product_list {
+ 	width: 382px;
+ 	float: left;
+ 	ul li {
+ 			float: left;
+ 			width:125px;
+ 			text-align: center;
+ 			margin-bottom: 36px;
+ 			img {
+ 					display: block;
+ 					margin-bottom: 25px;
+ 					cursor:pointer;
+			}
+}
+}
+
+aside.product_zoom {
+	width: 400px;
+	float: right;
+	position:relative;
+	top:-25px;
+}
+}
+/* gallery content end */
+}
+
+/* -------------------- end of product gallery styling -------------------- */
+
+// google language tool styling
+.goog-te-gadget-simple {
+	background-color: #000 !important;
+	border:none !important;
+}
+
+.goog-te-gadget-simple .goog-te-menu-value span {
+	color:$text;
+}
+
+.goog-te-gadget-icon {
+	display:none;
+}
+
+iframe.goog-te-banner-frame {
+	position:absolute;
+	display:none;
+}
+
+// new styling
+#google_translate_element {
+	position:absolute !important;
+	right: 0;
+}
+
+.goog-logo-link {
+	display: none;
+}
+
+select.goog-te-combo {
+	background: #000000;
+	color: $text;
+	padding: 5px;
+	border:none;
+	border-collapse:collapse;
+	outline:none;
+	box-shadow:0 0 0 #000000;
+	option {
+		margin-bottom:3px;
+		padding:2px 10px;
+		border:none;
+	}
+}
+
+.goog-te-gadget {
+	color:#000000 !important;
+	div, span {
+		border:1px solid #000000 !important;
+		box-shadow: 0px 0px 0px #000 !important;
+	}
+}
